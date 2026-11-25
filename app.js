@@ -31,6 +31,185 @@
     activeFilters: document.querySelector("#active-filters")
   };
 
+  let openPicker = null;
+  const filterPickers = [];
+
+  function enhanceSelect(select) {
+    const label = select.labels[0];
+    if (!label?.id) return;
+
+    const trigger = document.createElement("button");
+    const list = document.createElement("div");
+    trigger.type = "button";
+    trigger.id = `${select.id}-picker`;
+    trigger.className = "filter-picker";
+    trigger.setAttribute("role", "combobox");
+    trigger.setAttribute("aria-labelledby", label.id);
+    trigger.setAttribute("aria-controls", `${select.id}-options`);
+    trigger.setAttribute("aria-expanded", "false");
+    const description = select.getAttribute("aria-describedby");
+    if (description) trigger.setAttribute("aria-describedby", description);
+    list.id = `${select.id}-options`;
+    list.className = "filter-picker__options";
+    list.setAttribute("role", "listbox");
+    list.setAttribute("aria-labelledby", label.id);
+    list.hidden = true;
+
+    let highlighted = 0;
+    let typed = "";
+    let lastKeyAt = 0;
+
+    function close() {
+      list.hidden = true;
+      trigger.setAttribute("aria-expanded", "false");
+      trigger.removeAttribute("aria-activedescendant");
+      typed = "";
+      openPicker = null;
+    }
+
+    function position() {
+      const rect = trigger.getBoundingClientRect();
+      const below = window.innerHeight - rect.bottom - 12;
+      const above = rect.top - 12;
+      if (rect.bottom <= 0 || rect.top >= window.innerHeight) {
+        close();
+        return;
+      }
+      const height = Math.min(288, select.options.length * 44 + 2);
+      const opensUp = below < height && above > below;
+      list.style.left = `${rect.left}px`;
+      list.style.width = `${rect.width}px`;
+      list.style.top = opensUp ? "auto" : `${rect.bottom + 4}px`;
+      list.style.bottom = opensUp ? `${window.innerHeight - rect.top + 4}px` : "auto";
+      list.style.maxHeight = `${Math.min(height, opensUp ? above : below)}px`;
+    }
+
+    function highlight(index) {
+      list.children[highlighted]?.classList.remove("is-highlighted");
+      highlighted = Math.min(Math.max(index, 0), list.children.length - 1);
+      const option = list.children[highlighted];
+      if (!option) return;
+      option.classList.add("is-highlighted");
+      trigger.setAttribute("aria-activedescendant", option.id);
+      const top = option.offsetTop;
+      const bottom = top + option.offsetHeight;
+      // Keep keyboard navigation inside the list without scrolling the sticky toolbar.
+      if (top < list.scrollTop) list.scrollTop = top;
+      else if (bottom > list.scrollTop + list.clientHeight) list.scrollTop = bottom - list.clientHeight;
+    }
+
+    function open() {
+      if (openPicker === picker || trigger.disabled || !select.options.length) return;
+      openPicker?.close();
+      list.replaceChildren(...Array.from(select.options, (option, index) => {
+        const item = document.createElement("div");
+        item.id = `${list.id}-${index}`;
+        item.dataset.index = index;
+        item.setAttribute("role", "option");
+        item.setAttribute("aria-selected", String(option.selected));
+        item.textContent = option.text;
+        return item;
+      }));
+      openPicker = picker;
+      list.hidden = false;
+      list.scrollTop = 0;
+      trigger.setAttribute("aria-expanded", "true");
+      position();
+      if (!list.hidden) highlight(select.selectedIndex);
+    }
+
+    function commit(index) {
+      const changed = select.selectedIndex !== index;
+      select.selectedIndex = index;
+      close();
+      trigger.focus({ preventScroll: true });
+      if (changed) select.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+
+    const picker = { trigger, list, close, position };
+    trigger.addEventListener("click", () => {
+      if (list.hidden) open();
+      else close();
+    });
+    list.addEventListener("mousedown", (event) => {
+      if (event.target.closest("[role=option]")) event.preventDefault();
+    });
+    list.addEventListener("pointermove", (event) => {
+      const option = event.target.closest("[role=option]");
+      if (event.pointerType === "mouse" && option) highlight(Number(option.dataset.index));
+    });
+    list.addEventListener("click", (event) => {
+      const option = event.target.closest("[role=option]");
+      if (option) commit(Number(option.dataset.index));
+    });
+    trigger.addEventListener("keydown", (event) => {
+      const key = event.key;
+      if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey) return;
+      if (key === "Escape" || key === "Tab") {
+        if (list.hidden) return;
+        if (key === "Escape") event.preventDefault();
+        close();
+        return;
+      }
+      if (key === "Enter" || key === " ") {
+        event.preventDefault();
+        if (event.repeat) return;
+        if (list.hidden) open();
+        else commit(highlighted);
+        return;
+      }
+      const offset = key === "ArrowDown" ? 1 : key === "ArrowUp" ? -1 : 0;
+      if (offset || key === "Home" || key === "End") {
+        event.preventDefault();
+        open();
+        if (!list.hidden) highlight(offset ? highlighted + offset : key === "Home" ? 0 : list.children.length - 1);
+        return;
+      }
+      if (key.length !== 1) return;
+      event.preventDefault();
+      open();
+      if (list.hidden) return;
+      const letter = key.toLocaleLowerCase("zh-CN");
+      const time = Date.now();
+      const continuing = time - lastKeyAt < 650 && typed !== letter;
+      typed = continuing ? typed + letter : letter;
+      lastKeyAt = time;
+      const options = Array.from(select.options);
+      const start = highlighted + Number(!continuing);
+      for (let step = 0; step < options.length; step += 1) {
+        const index = (start + step) % options.length;
+        if (!options[index].text.toLocaleLowerCase("zh-CN").startsWith(typed)) continue;
+        highlight(index);
+        break;
+      }
+    });
+
+    function sync() {
+      if (openPicker === picker) close();
+      trigger.textContent = select.selectedOptions[0]?.text || "";
+      trigger.disabled = select.disabled;
+    }
+
+    try {
+      sync();
+      select.after(trigger, list);
+      label.htmlFor = trigger.id;
+      select.hidden = true;
+      filterPickers.push(sync);
+    } catch {
+      list.remove();
+      trigger.remove();
+      label.htmlFor = select.id;
+      select.hidden = false;
+    }
+  }
+
+  function closePickerOutside(event) {
+    if (openPicker && !openPicker.trigger.contains(event.target) && !openPicker.list.contains(event.target)) {
+      openPicker.close();
+    }
+  }
+
   const text = (value, fallback = "") => value == null || value === "" ? fallback : String(value);
   const escapeHtml = (value) => text(value).replace(/[&<>'"]/g, (character) => ({
     "&": "&amp;",
@@ -283,6 +462,7 @@
   }
 
   function render() {
+    filterPickers.forEach((sync) => sync());
     const disclosureState = new Map([...elements.grid.querySelectorAll(".movie-card")].map((card) => [
       card.dataset.movieKey,
       { history: card.querySelector(".history").open, info: Boolean(card.querySelector(".movie-info")?.open) }
@@ -401,5 +581,10 @@
   fillYears();
   updateTimelineSemantics();
   elements.moreFilters.open = window.matchMedia("(min-width: 981px)").matches;
+  [elements.tier, elements.year, elements.subtier, elements.sort].forEach(enhanceSelect);
+  document.addEventListener("pointerdown", closePickerOutside);
+  document.addEventListener("focusin", closePickerOutside);
+  window.addEventListener("resize", () => openPicker?.position());
+  window.addEventListener("scroll", () => openPicker?.position(), { passive: true });
   render();
 })();
