@@ -3,9 +3,17 @@
   "uid": "4140446",
   "dynamicUrl": "https://space.bilibili.com/4140446/dynamic",
   "checkpoint": {
-    "checkedAt": "2026-11-18T01:01:49+08:00",
+    "checkedAt": "2026-11-26T02:25:09+08:00",
     "status": "complete",
     "anchors": [
+      {
+        "dynamicId": "1272006538120134676",
+        "url": "https://t.bilibili.com/1272006538120134676",
+        "publishedAt": "2026-11-18T19:15+08:00",
+        "timePrecision": "minute",
+        "localCardIndex": 465,
+        "excerpt": "深度解析寻宝佳作《十二生肖》"
+      },
       {
         "dynamicId": "1267950096182411273",
         "url": "https://t.bilibili.com/1267950096182411273",
@@ -21,14 +29,6 @@
         "timePrecision": "minute",
         "localCardIndex": 463,
         "excerpt": "深度解析影史最佳寻宝喜剧《飞鹰计划》"
-      },
-      {
-        "dynamicId": "1257039436125831186",
-        "url": "https://t.bilibili.com/1257039436125831186",
-        "publishedAt": "2026-10-09T11:15+08:00",
-        "timePrecision": "minute",
-        "localCardIndex": 2,
-        "excerpt": "两部值得看，剩下全完蛋！历史最难看国庆档观影总结"
       }
     ]
   },
@@ -89,9 +89,15 @@
         "excerpt": "睡醒之后回味了一下，评级调到地级中等，这电影太TM好了，具体的视频说。",
         "decision": "include",
         "reason": "本人转发自己的生化危机爆发夜原评级，明确调到地级中等；该调级事件已在档案中。",
-        "movies": ["生化危机爆发夜"],
+        "movies": [
+          "生化危机爆发夜"
+        ],
         "quotedDynamicId": "1255407765180907544",
-        "event": {"title": "生化危机爆发夜", "rawRating": "地级中等", "status": "调级"}
+        "event": {
+          "title": "生化危机爆发夜",
+          "rawRating": "地级中等",
+          "status": "调级"
+        }
       },
       {
         "localCardIndex": 4,
@@ -103,8 +109,14 @@
         "excerpt": "生化危机爆发夜 玄级上等",
         "decision": "include",
         "reason": "本人明确片名与评级；原事件已存在，本次仅将错误的卡片 #3 归属修正到 #4。",
-        "movies": ["生化危机爆发夜"],
-        "event": {"title": "生化危机爆发夜", "rawRating": "玄级上等", "status": "明确评级"}
+        "movies": [
+          "生化危机爆发夜"
+        ],
+        "event": {
+          "title": "生化危机爆发夜",
+          "rawRating": "玄级上等",
+          "status": "明确评级"
+        }
       }
     ]
   },
@@ -1116,6 +1128,84 @@
       "oldMoviesWithNewRatings": 0,
       "newRatingEvents": 0,
       "cards": []
+    },
+    {
+      "checkedAt": "2026-11-26T02:25:09+08:00",
+      "status": "complete",
+      "previousCheckedAt": "2026-11-18T01:01:49+08:00",
+      "fromAnchors": [
+        {
+          "dynamicId": "1267950096182411273",
+          "url": "https://t.bilibili.com/1267950096182411273",
+          "publishedAt": "2026-11-07T20:53+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 464,
+          "excerpt": "我们仅有一次的人生  黄级"
+        },
+        {
+          "dynamicId": "1263886013393010710",
+          "url": "https://t.bilibili.com/1263886013393010710",
+          "publishedAt": "2026-10-27T22:03+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 463,
+          "excerpt": "深度解析影史最佳寻宝喜剧《飞鹰计划》"
+        },
+        {
+          "dynamicId": "1257039436125831186",
+          "url": "https://t.bilibili.com/1257039436125831186",
+          "publishedAt": "2026-10-09T11:15+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 2,
+          "excerpt": "两部值得看，剩下全完蛋！历史最难看国庆档观影总结"
+        }
+      ],
+      "toAnchors": [
+        {
+          "dynamicId": "1272006538120134676",
+          "url": "https://t.bilibili.com/1272006538120134676",
+          "publishedAt": "2026-11-18T19:15+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 465,
+          "excerpt": "深度解析寻宝佳作《十二生肖》"
+        },
+        {
+          "dynamicId": "1267950096182411273",
+          "url": "https://t.bilibili.com/1267950096182411273",
+          "publishedAt": "2026-11-07T20:53+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 464,
+          "excerpt": "我们仅有一次的人生  黄级"
+        },
+        {
+          "dynamicId": "1263886013393010710",
+          "url": "https://t.bilibili.com/1263886013393010710",
+          "publishedAt": "2026-10-27T22:03+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 463,
+          "excerpt": "深度解析影史最佳寻宝喜剧《飞鹰计划》"
+        }
+      ],
+      "newDynamicCount": 1,
+      "reviewedUniqueCards": 1,
+      "includedCards": 0,
+      "excludedCards": 1,
+      "newMovies": 0,
+      "oldMoviesWithNewRatings": 0,
+      "newRatingEvents": 0,
+      "cards": [
+        {
+          "localCardIndex": 465,
+          "decision": "exclude",
+          "reason": "视频投稿卡；本人动态没有明确评级。",
+          "dynamicId": "1272006538120134676",
+          "url": "https://t.bilibili.com/1272006538120134676",
+          "publishedAt": "2026-11-18T19:15+08:00",
+          "timePrecision": "minute",
+          "pinned": false,
+          "excerpt": "深度解析寻宝佳作《十二生肖》",
+          "movies": []
+        }
+      ]
     }
   ]
 }
