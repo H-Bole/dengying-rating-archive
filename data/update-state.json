@@ -3,7 +3,7 @@
   "uid": "4140446",
   "dynamicUrl": "https://space.bilibili.com/4140446/dynamic",
   "checkpoint": {
-    "checkedAt": "2026-12-06T01:02:25+08:00",
+    "checkedAt": "2026-12-07T00:58:12+08:00",
     "status": "complete",
     "anchors": [
       {
@@ -1679,6 +1679,71 @@
       "checkedAt": "2026-12-06T01:02:25+08:00",
       "status": "complete",
       "previousCheckedAt": "2026-12-05T01:04:14+08:00",
+      "fromAnchors": [
+        {
+          "dynamicId": "1275729089377861641",
+          "url": "https://t.bilibili.com/1275729089377861641",
+          "publishedAt": "2026-11-28T20:00+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 466,
+          "excerpt": "解析隐藏伏笔，重温主线剧情，顺带评定人物能力与战力。"
+        },
+        {
+          "dynamicId": "1272006538120134676",
+          "url": "https://t.bilibili.com/1272006538120134676",
+          "publishedAt": "2026-11-18T19:15+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 465,
+          "excerpt": "深度解析寻宝佳作《十二生肖》"
+        },
+        {
+          "dynamicId": "1267950096182411273",
+          "url": "https://t.bilibili.com/1267950096182411273",
+          "publishedAt": "2026-11-07T20:53+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 464,
+          "excerpt": "我们仅有一次的人生  黄级"
+        }
+      ],
+      "toAnchors": [
+        {
+          "dynamicId": "1275729089377861641",
+          "url": "https://t.bilibili.com/1275729089377861641",
+          "publishedAt": "2026-11-28T20:00+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 466,
+          "excerpt": "解析隐藏伏笔，重温主线剧情，顺带评定人物能力与战力。"
+        },
+        {
+          "dynamicId": "1272006538120134676",
+          "url": "https://t.bilibili.com/1272006538120134676",
+          "publishedAt": "2026-11-18T19:15+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 465,
+          "excerpt": "深度解析寻宝佳作《十二生肖》"
+        },
+        {
+          "dynamicId": "1267950096182411273",
+          "url": "https://t.bilibili.com/1267950096182411273",
+          "publishedAt": "2026-11-07T20:53+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 464,
+          "excerpt": "我们仅有一次的人生  黄级"
+        }
+      ],
+      "newDynamicCount": 0,
+      "reviewedUniqueCards": 0,
+      "includedCards": 0,
+      "excludedCards": 0,
+      "newMovies": 0,
+      "oldMoviesWithNewRatings": 0,
+      "newRatingEvents": 0,
+      "cards": []
+    },
+    {
+      "checkedAt": "2026-12-07T00:58:12+08:00",
+      "status": "complete",
+      "previousCheckedAt": "2026-12-06T01:02:25+08:00",
       "fromAnchors": [
         {
           "dynamicId": "1275729089377861641",
