@@ -3,7 +3,7 @@
   "uid": "4140446",
   "dynamicUrl": "https://space.bilibili.com/4140446/dynamic",
   "checkpoint": {
-    "checkedAt": "2026-12-12T09:49:47+08:00",
+    "checkedAt": "2026-12-13T01:04:14+08:00",
     "status": "complete",
     "anchors": [
       {
@@ -1947,6 +1947,71 @@
           "movies": []
         }
       ]
+    },
+    {
+      "checkedAt": "2026-12-13T01:04:14+08:00",
+      "status": "complete",
+      "previousCheckedAt": "2026-12-12T09:49:47+08:00",
+      "fromAnchors": [
+        {
+          "dynamicId": "1279640168232386565",
+          "url": "https://t.bilibili.com/1279640168232386565",
+          "publishedAt": "2026-12-09T08:57+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 467,
+          "excerpt": "2026抽象电影TOP20（上）"
+        },
+        {
+          "dynamicId": "1275729089377861641",
+          "url": "https://t.bilibili.com/1275729089377861641",
+          "publishedAt": "2026-11-28T20:00+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 466,
+          "excerpt": "解析隐藏伏笔，重温主线剧情，顺带评定人物能力与战力。"
+        },
+        {
+          "dynamicId": "1272006538120134676",
+          "url": "https://t.bilibili.com/1272006538120134676",
+          "publishedAt": "2026-11-18T19:15+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 465,
+          "excerpt": "深度解析寻宝佳作《十二生肖》"
+        }
+      ],
+      "toAnchors": [
+        {
+          "dynamicId": "1279640168232386565",
+          "url": "https://t.bilibili.com/1279640168232386565",
+          "publishedAt": "2026-12-09T08:57+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 467,
+          "excerpt": "2026抽象电影TOP20（上）"
+        },
+        {
+          "dynamicId": "1275729089377861641",
+          "url": "https://t.bilibili.com/1275729089377861641",
+          "publishedAt": "2026-11-28T20:00+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 466,
+          "excerpt": "解析隐藏伏笔，重温主线剧情，顺带评定人物能力与战力。"
+        },
+        {
+          "dynamicId": "1272006538120134676",
+          "url": "https://t.bilibili.com/1272006538120134676",
+          "publishedAt": "2026-11-18T19:15+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 465,
+          "excerpt": "深度解析寻宝佳作《十二生肖》"
+        }
+      ],
+      "newDynamicCount": 0,
+      "reviewedUniqueCards": 0,
+      "includedCards": 0,
+      "excludedCards": 0,
+      "newMovies": 0,
+      "oldMoviesWithNewRatings": 0,
+      "newRatingEvents": 0,
+      "cards": []
     }
   ]
 }
