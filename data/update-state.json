@@ -3,9 +3,25 @@
   "uid": "4140446",
   "dynamicUrl": "https://space.bilibili.com/4140446/dynamic",
   "checkpoint": {
-    "checkedAt": "2026-12-16T01:01:55+08:00",
+    "checkedAt": "2026-12-17T01:06:56+08:00",
     "status": "complete",
     "anchors": [
+      {
+        "dynamicId": "1282308090247512080",
+        "url": "https://t.bilibili.com/1282308090247512080",
+        "publishedAt": "2026-12-16T13:30+08:00",
+        "timePrecision": "minute",
+        "localCardIndex": 469,
+        "excerpt": "复联5 玄级中等 值回票价 不及预期"
+      },
+      {
+        "dynamicId": "1282301527535386632",
+        "url": "https://t.bilibili.com/1282301527535386632",
+        "publishedAt": "2026-12-16T13:04+08:00",
+        "timePrecision": "minute",
+        "localCardIndex": 468,
+        "excerpt": "2026抽象电影TOP20（下）"
+      },
       {
         "dynamicId": "1279640168232386565",
         "url": "https://t.bilibili.com/1279640168232386565",
@@ -13,22 +29,6 @@
         "timePrecision": "minute",
         "localCardIndex": 467,
         "excerpt": "2026抽象电影TOP20（上）"
-      },
-      {
-        "dynamicId": "1275729089377861641",
-        "url": "https://t.bilibili.com/1275729089377861641",
-        "publishedAt": "2026-11-28T20:00+08:00",
-        "timePrecision": "minute",
-        "localCardIndex": 466,
-        "excerpt": "解析隐藏伏笔，重温主线剧情，顺带评定人物能力与战力。"
-      },
-      {
-        "dynamicId": "1272006538120134676",
-        "url": "https://t.bilibili.com/1272006538120134676",
-        "publishedAt": "2026-11-18T19:15+08:00",
-        "timePrecision": "minute",
-        "localCardIndex": 465,
-        "excerpt": "深度解析寻宝佳作《十二生肖》"
       }
     ]
   },
@@ -2142,6 +2142,98 @@
       "oldMoviesWithNewRatings": 0,
       "newRatingEvents": 0,
       "cards": []
+    },
+    {
+      "checkedAt": "2026-12-17T01:06:56+08:00",
+      "status": "complete",
+      "previousCheckedAt": "2026-12-16T01:01:55+08:00",
+      "fromAnchors": [
+        {
+          "dynamicId": "1279640168232386565",
+          "url": "https://t.bilibili.com/1279640168232386565",
+          "publishedAt": "2026-12-09T08:57+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 467,
+          "excerpt": "2026抽象电影TOP20（上）"
+        },
+        {
+          "dynamicId": "1275729089377861641",
+          "url": "https://t.bilibili.com/1275729089377861641",
+          "publishedAt": "2026-11-28T20:00+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 466,
+          "excerpt": "解析隐藏伏笔，重温主线剧情，顺带评定人物能力与战力。"
+        },
+        {
+          "dynamicId": "1272006538120134676",
+          "url": "https://t.bilibili.com/1272006538120134676",
+          "publishedAt": "2026-11-18T19:15+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 465,
+          "excerpt": "深度解析寻宝佳作《十二生肖》"
+        }
+      ],
+      "toAnchors": [
+        {
+          "dynamicId": "1282308090247512080",
+          "url": "https://t.bilibili.com/1282308090247512080",
+          "publishedAt": "2026-12-16T13:30+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 469,
+          "excerpt": "复联5 玄级中等 值回票价 不及预期"
+        },
+        {
+          "dynamicId": "1282301527535386632",
+          "url": "https://t.bilibili.com/1282301527535386632",
+          "publishedAt": "2026-12-16T13:04+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 468,
+          "excerpt": "2026抽象电影TOP20（下）"
+        },
+        {
+          "dynamicId": "1279640168232386565",
+          "url": "https://t.bilibili.com/1279640168232386565",
+          "publishedAt": "2026-12-09T08:57+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 467,
+          "excerpt": "2026抽象电影TOP20（上）"
+        }
+      ],
+      "newDynamicCount": 2,
+      "reviewedUniqueCards": 2,
+      "includedCards": 1,
+      "excludedCards": 1,
+      "newMovies": 1,
+      "oldMoviesWithNewRatings": 0,
+      "newRatingEvents": 1,
+      "cards": [
+        {
+          "localCardIndex": 469,
+          "decision": "include",
+          "reason": "本人正文明确给出影片简称「复联5」及玄级中等评级。",
+          "dynamicId": "1282308090247512080",
+          "url": "https://t.bilibili.com/1282308090247512080",
+          "publishedAt": "2026-12-16T13:30+08:00",
+          "timePrecision": "minute",
+          "pinned": false,
+          "excerpt": "复联5 玄级中等 值回票价 不及预期",
+          "movies": [
+            "复仇者联盟5：毁灭之日"
+          ]
+        },
+        {
+          "localCardIndex": 468,
+          "decision": "exclude",
+          "reason": "视频投稿卡；动态正文仅发布年度电影盘点视频，未给出明确片名和档案评级。",
+          "dynamicId": "1282301527535386632",
+          "url": "https://t.bilibili.com/1282301527535386632",
+          "publishedAt": "2026-12-16T13:04+08:00",
+          "timePrecision": "minute",
+          "pinned": false,
+          "excerpt": "2026抽象电影TOP20（下）",
+          "movies": []
+        }
+      ]
     }
   ]
 }
