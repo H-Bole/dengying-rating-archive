@@ -3,7 +3,7 @@
   "uid": "4140446",
   "dynamicUrl": "https://space.bilibili.com/4140446/dynamic",
   "checkpoint": {
-    "checkedAt": "2026-12-19T01:02:38+08:00",
+    "checkedAt": "2026-12-20T01:00:32+08:00",
     "status": "complete",
     "anchors": [
       {
@@ -2304,6 +2304,71 @@
       "checkedAt": "2026-12-19T01:02:38+08:00",
       "status": "complete",
       "previousCheckedAt": "2026-12-18T01:00:36+08:00",
+      "fromAnchors": [
+        {
+          "dynamicId": "1282308090247512080",
+          "url": "https://t.bilibili.com/1282308090247512080",
+          "publishedAt": "2026-12-16T13:30+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 469,
+          "excerpt": "复联5 玄级中等 值回票价 不及预期"
+        },
+        {
+          "dynamicId": "1282301527535386632",
+          "url": "https://t.bilibili.com/1282301527535386632",
+          "publishedAt": "2026-12-16T13:04+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 468,
+          "excerpt": "2026抽象电影TOP20（下）"
+        },
+        {
+          "dynamicId": "1279640168232386565",
+          "url": "https://t.bilibili.com/1279640168232386565",
+          "publishedAt": "2026-12-09T08:57+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 467,
+          "excerpt": "2026抽象电影TOP20（上）"
+        }
+      ],
+      "toAnchors": [
+        {
+          "dynamicId": "1282308090247512080",
+          "url": "https://t.bilibili.com/1282308090247512080",
+          "publishedAt": "2026-12-16T13:30+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 469,
+          "excerpt": "复联5 玄级中等 值回票价 不及预期"
+        },
+        {
+          "dynamicId": "1282301527535386632",
+          "url": "https://t.bilibili.com/1282301527535386632",
+          "publishedAt": "2026-12-16T13:04+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 468,
+          "excerpt": "2026抽象电影TOP20（下）"
+        },
+        {
+          "dynamicId": "1279640168232386565",
+          "url": "https://t.bilibili.com/1279640168232386565",
+          "publishedAt": "2026-12-09T08:57+08:00",
+          "timePrecision": "minute",
+          "localCardIndex": 467,
+          "excerpt": "2026抽象电影TOP20（上）"
+        }
+      ],
+      "newDynamicCount": 0,
+      "reviewedUniqueCards": 0,
+      "includedCards": 0,
+      "excludedCards": 0,
+      "newMovies": 0,
+      "oldMoviesWithNewRatings": 0,
+      "newRatingEvents": 0,
+      "cards": []
+    },
+    {
+      "checkedAt": "2026-12-20T01:00:32+08:00",
+      "status": "complete",
+      "previousCheckedAt": "2026-12-19T01:02:38+08:00",
       "fromAnchors": [
         {
           "dynamicId": "1282308090247512080",
